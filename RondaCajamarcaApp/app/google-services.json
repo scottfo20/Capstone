@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "217918367860",
+    "project_id": "reportes-urbanos-cajamarca",
+    "storage_bucket": "reportes-urbanos-cajamarca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:217918367860:android:d08035e636ffb2e6880921",
+        "android_client_info": {
+          "package_name": "com.ronda.cajamarca"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzyVyc9zlejlNGac6NFr7Mm-6fdPZkEGQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
